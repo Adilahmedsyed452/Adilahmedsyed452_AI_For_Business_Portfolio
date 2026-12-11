@@ -27,9 +27,30 @@ Generative Artificial Intelligence was used as a supporting tool throughout thes
 6. Project 6 Chapter 10: Artificial Neural Networks<br>
 7. Project 7 Chapter 16: Natural Language Processing<br>
 
+
 ## Link to the Project Notebooks
 
-[View My Complete Projects on Google Drive](PASTE_GOOGLE_DRIVE_PUBLIC_LINK_HERE)
+### Project 1: Chapter 2 – End-to-End Machine Learning Project
+Word document – California Housing dataset analysis.
+
+### Project 2: Chapter 3 – Classification
+[Open Google Colab](https://colab.research.google.com/drive/1-2z3dw80PkDNldyBGKj5AoO-SVBJXyFr?usp=sharing)
+
+### Project 3: Chapter 5 – Support Vector Machines
+[Open Google Colab](https://colab.research.google.com/drive/1rl5J4Jixd-qulI9uN5zFw_uV2qMewQk6?usp=sharing)
+
+### Project 4: Chapter 6 – Decision Trees
+[Open Google Colab](https://colab.research.google.com/drive/1OasvmjsxrN5BXlOjoA0nAxGiFaI-2suR?usp=sharing)
+
+### Project 5: Chapter 8 – Dimensionality Reduction
+[Open Google Colab](https://colab.research.google.com/drive/1ZCG6nmSFy93-JypWxC0E9lc07vk1Tzdm?usp=sharing)
+
+### Project 6: Chapter 10 – Artificial Neural Networks
+[Open Google Colab](https://colab.research.google.com/drive/1dBf0khEDu-YQvIfInQX4f3M_M5eEsS5J?usp=sharing)
+
+### Project 7: Chapter 16 – Natural Language Processing
+[Open Google Colab](https://colab.research.google.com/drive/1wXGCzUNAhl-dPROjkAeBCr6J3AkS6NTF?usp=sharing)
+
 
 ## GitHub Portfolio
 
