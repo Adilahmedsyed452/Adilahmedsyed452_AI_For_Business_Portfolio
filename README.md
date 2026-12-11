@@ -51,6 +51,11 @@ Word document – California Housing dataset analysis.
 ### Project 7: Chapter 16 – Natural Language Processing
 [Open Google Colab](https://colab.research.google.com/drive/1wXGCzUNAhl-dPROjkAeBCr6J3AkS6NTF?usp=sharing)
 
+## Google Drive Portfolio
+
+[View All Seven Projects – AI_For_Business](https://drive.google.com/drive/folders/1TLIlOcc3bMQNW9lh-N1tNltoSq5bCKOj?usp=sharing)
+
+
 
 ## GitHub Portfolio
 
